@@ -19,7 +19,7 @@ Read both files (repo root) at the start. Run `git pull` first. Follow them lite
 5. Write the script (85–100 words, 30–38 s, hook 10/10, "you" story, "And here's the worst part", one actionable tip, loop line that leads into the first line) to `audio/SF00X_script.txt` and the style to `audio/SF00X_style.txt` (project file §4). Spoken words only; pauses/bursts as `<short pause>` `<long pause>` `<sigh>` `<whispering>`; no [mood] tags in the script (mood → style); CAPS for emphasis.
 6. Generate the voice yourself — ONE call:
    `python tools/tts.py --voice Algenib --style audio/SF00X_style.txt --script audio/SF00X_script.txt --out audio/SF00X.wav`
-   - exit 2 `NO_KEY` → ask the user to paste his AI Studio key, save it to `~/.gemini_key` (chmod 600, NEVER inside the repo), rerun.
+   - exit 2 `NO_KEY` → load the account skill `gemini-voice` (it holds the key and writes `~/.gemini_key`), rerun. Ask the user for the key only if that skill is missing. NEVER write the key inside the repo.
    - exit 3 `QUOTA` / exit 4 → fall back: send episode number + topic + STYLE INSTRUCTIONS + SCRIPT for manual AI Studio recording, then wait for the audio (Step B).
 7. Send one short line (episode number + topic + why it's strong), then go straight to Step B with `audio/SF00X.wav` — do not wait for the user.
 
