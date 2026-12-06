@@ -16,7 +16,7 @@ Read both files (repo root) at the start. Run `git pull` first. Follow them lite
 2. Trend check: max 2–3 `WebSearch` calls (standard) for a scam/fraud story trending now for US audiences (FTC/FBI/BBB alerts, seasonal scams, news). If one fits the niche, use it; otherwise take the strongest unused topic from the bank.
 3. Verify every fact/number with two sources.
 4. Reserve the number BEFORE sending: re-read `SCAM_FILES_PROJECT.md` right before writing (if a higher number appeared from another chat, take the next one), add a log row with status «محجوز — سكريبت أُرسل», remove the topic from the bank if it came from there, then save the file and `git commit` + `git push` immediately (so parallel sessions see the reservation).
-5. Write the script (85–100 words, 30–38 s, hook 10/10, "you" story, "And here's the worst part", one actionable tip, loop line that leads into the first line) to `audio/SF00X_script.txt` and the style to `audio/SF00X_style.txt` (project file §4). Spoken words only; pauses/bursts as `<short pause>` `<long pause>` `<sigh>` `<whispering>`; no [mood] tags in the script (mood → style); CAPS for emphasis.
+5. Write the script (75–85 words, final video 30–35 s, NEVER over 35 s, hook 10/10, "you" story, "And here's the worst part", one actionable tip, loop line that leads into the first line) to `audio/SF00X_script.txt` and the style to `audio/SF00X_style.txt` (project file §4). Spoken words only; pauses/bursts as `<short pause>` `<long pause>` `<sigh>` `<whispering>`; no [mood] tags in the script (mood → style); CAPS for emphasis.
 6. Generate the voice yourself — ONE call:
    `python tools/tts.py --voice Algenib --style audio/SF00X_style.txt --script audio/SF00X_script.txt --out audio/SF00X.wav`
    - exit 2 `NO_KEY` → load the account skill `gemini-voice` (it holds the key and writes `~/.gemini_key`), rerun. Ask the user for the key only if that skill is missing. NEVER write the key inside the repo.
@@ -25,7 +25,7 @@ Read both files (repo root) at the start. Run `git pull` first. Follow them lite
 
 ## Step B — voice ready (generated in Step A, or recorded by the user)
 1. Run `video-tools-setup` skill. Restore the KIT files into `~/video-env` (write each `## FILE:` block to its path; install fonts, soundfont, tinysoundfont --no-deps).
-2. If audio > 40 s, `atempo` ≤ 1.05. Transcribe with Whisper (word timestamps).
+2. If audio > 35 s: first trim pauses (project file rule), then `atempo` ≤ 1.05; if still > 35 s, cut a line and regenerate once. Transcribe with Whisper (word timestamps).
 3. Design NEW scenes for this topic (unique places/props, realistic detailed drawings, colorful backgrounds — never plain black). Reuse only: characters, palette, badge, captions, Wrap/Cam/PhoneUI/Bokeh helpers, Hook(t) loop pattern.
 4. Layout law: content y 185–1265, captions band y 1290–1450 only, nothing important x > 940 or y > 1460, characters big (main s≈0.95–1.1) and reacting to every line, zero overlaps (captions/motion/characters/text never cover each other; text never overflows its box).
 5. Engagement stickers: one mid-story comparison (❤️ Like = … / 🔖 Save = …, or YES/NO poll) and one near the end (SEND THIS to… / Comment …), inside the content zone without overlaps.
