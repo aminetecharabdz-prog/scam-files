@@ -78,7 +78,7 @@
 
 ## 11) التسليم (رسالة قصيرة)
 1. ملف MP4 في `out/SF00X.mp4`.
-2. **نص تيك توك**: سطر واحد قوي (≤150 حرفًا) + 4–6 هاشتاغات (#scam #scamalert + خاصة بالموضوع).
+2. **نص تيك توك** بهذا الترتيب (بالإنجليزية): سطر هوك ≤80 حرفًا فيه الكلمة المفتاحية للبحث → جملة أو جملتان سياق بكلمات البحث الطبيعية (المجموع 150–300 حرف) → سؤال يدفع للتعليق → سطر أخير: 4–6 هاشتاغات (2 عامة مثل #scam #scamalert + 2–3 خاصة بالموضوع + #scamfiles).
 3. **تعليق مثبت**: سؤال/مقارنة تفاعلية (مثل: "❤️ = you'd fall for it, 🔖 = you'd catch it. Let's see who wins 👇").
 4. **برومبت الصورة المصغرة** (بالإنجليزية) بهذا القالب:
    > Vertical 9:16 TikTok cover, 1080x1920, bold flat-vector cartoon with thick dark-navy outlines and soft shading. Brand palette only: red #FF3B30, yellow #FFD60A, blue #3B82F6, green #22C55E, navy #0B1022. Character JOE: big round head, light skin, brown hair, yellow baseball cap with a small red "!" badge, blue hoodie, shocked face. Villain THE HOOD: red hoodie, black void face with glowing yellow slanted eyes and a toothy grin, [headset if phone scam]. Scene: [المشهد المناسب للهوك]. Huge headline text at top: "[2–4 كلمات هوك]" in heavy white sans-serif with thick black stroke, one key word in yellow/red. Small red "SCAM FILES" badge top-left. Keep the bottom 20% and right edge free of text. High contrast, cinematic lighting, no real logos.
