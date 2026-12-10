@@ -1162,8 +1162,10 @@ import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt
 SR=48000; N=int(SR*39.47)
 exec(open('fxdefs.py').read())
-v,_=sf.read('/home/claude/sf002/in/voice_fast.wav',dtype='float32')
+v,vsr=sf.read('/home/claude/sf002/in/voice_fast.wav',dtype='float32')
 if v.ndim>1: v=v.mean(1)
+if vsr!=SR:  # Gemini TTS = 24 kHz: without this the voice plays 2x fast (unintelligible)
+  from scipy.signal import resample_poly; from math import gcd; k=gcd(SR,vsr); v=resample_poly(v,SR//k,vsr//k).astype('float32')
 v=np.pad(v/np.max(np.abs(v))*0.9,(0,N))[:N]
 m,_=sf.read('music2.wav'); m=m.mean(1)[:N]; m=np.pad(m,(0,N-len(m)))
 gm,_=sf.read('gmfx.wav'); gm=gm.mean(1)[:N]; gm=np.pad(gm,(0,N-len(gm)))
